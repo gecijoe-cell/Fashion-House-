@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Velora Studio | Trendy Fashion</title>
+    <meta
+      name="description"
+      content="Discover curated fashion essentials with elegant style and premium pricing."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a href="#" class="logo">Velora Studio</a>
+      <nav class="nav-links">
+        <a href="#new">New In</a>
+        <a href="#shop">Shop</a>
+        <a href="#about">About</a>
+      </nav>
+      <div class="topbar-actions">
+        <span class="pill">Free shipping over $80</span>
+        <button class="cart-btn" type="button">Bag <span id="cart-count">0</span></button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Spring / Summer 2026</p>
+          <h1>Style that speaks before you do.</h1>
+          <p>
+            Shop standout outfits, polished essentials, and statement accessories at
+            irresistible prices.
+          </p>
+          <div class="hero-actions">
+            <a href="#shop" class="btn btn-primary">Shop Now</a>
+            <a href="#about" class="btn btn-secondary">Why Velora</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <img
+            src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80"
+            alt="Model wearing a modern fashion look"
+          />
+        </div>
+      </section>
+
+      <section class="highlights" id="about">
+        <article>
+          <h3>Fast Delivery</h3>
+          <p>Priority dispatch and easy returns on every order.</p>
+        </article>
+        <article>
+          <h3>Premium Quality</h3>
+          <p>Soft fabrics, polished finishes, and trend-right pieces.</p>
+        </article>
+        <article>
+          <h3>Easy Styling</h3>
+          <p>Curated looks designed to mix, match, and elevate.</p>
+        </article>
+      </section>
+
+      <section class="shop-section" id="shop">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Featured Picks</p>
+            <h2>Fresh arrivals for every mood</h2>
+          </div>
+          <div class="filter-group" aria-label="Product filters">
+            <button class="filter-btn active" data-category="All">All</button>
+            <button class="filter-btn" data-category="Women">Women</button>
+            <button class="filter-btn" data-category="Men">Men</button>
+            <button class="filter-btn" data-category="Accessories">Accessories</button>
+          </div>
+        </div>
+
+        <div id="product-grid" class="product-grid"></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© 2026 Velora Studio. Crafted for modern wardrobes.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
