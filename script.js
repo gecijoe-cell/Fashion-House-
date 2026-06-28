@@ -2,7 +2,7 @@ const products = [
   {
     id: 1,
     name: 'Citrus Knit Set',
-    category: 'Women',
+    category: 'both men and Women',
     price: 74,
     description: 'Soft texture with an effortless street-ready finish.',
     image:
